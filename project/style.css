@@ -1,0 +1,16 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+#bars {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  margin-top: 20px;
+  height: 300px;
+}
+.bar {
+  width: 20px;
+  margin: 0 2px;
+  background-color: steelblue;
+}
